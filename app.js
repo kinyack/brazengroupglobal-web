@@ -69,7 +69,7 @@
     }
     if (calcCtaBtn) {
       const msg =
-        "Hola Jaime, vengo de brazengroupglobal.com. Calculé una fuga estimada de " +
+        "Hola equipo de Brazen Group Global, vengo de brazengroupglobal.com. Calculé una fuga estimada de " +
         formatUsd(minUsd) + " a " + formatUsd(maxUsd) + "/mes en mi negocio (" + rubroInfo.label +
         "). Quisiera coordinar el Diagnóstico sin costo + el Bot para WhatsApp de regalo.";
       calcCtaBtn.href = "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(msg);
@@ -90,7 +90,7 @@
   if (calcTicket) calcTicket.addEventListener("input", updateCalculator);
   updateCalculator();
 
-  // 3. Diagnostic / Contact Form -> Opens pre-filled WhatsApp directly to Jaime
+  // 3. Diagnostic / Contact Form -> Opens pre-filled WhatsApp directly
   const diagForm = document.getElementById("diagForm");
   if (diagForm) {
     diagForm.addEventListener("submit", function (ev) {
@@ -102,14 +102,14 @@
       const interes = (document.getElementById("fInteres").value || "").trim();
 
       const lines = [
-        "Hola Jaime, te escribo desde brazengroupglobal.com.",
+        "Hola equipo de Brazen Group Global, te escribo desde brazengroupglobal.com.",
         nombre ? "• Nombre: " + nombre : "",
         empresa ? "• Empresa: " + empresa : "",
         rubro ? "• Rubro: " + rubro : "",
         pais ? "• País / Ciudad: " + pais : "",
         interes ? "• Interés principal: " + interes : "",
         "",
-        "Quisiera coordinar la sesión breve de diagnóstico sin costo (20–30 min) + el primer Bot configurado de regalo para WhatsApp.",
+        "Quisiera recibir información / coordinar el siguiente paso.",
       ].filter(Boolean);
 
       const waUrl = "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(lines.join("\n"));
