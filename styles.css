@@ -893,5 +893,57 @@ input[type="range"] {
 
   .wa-float {
     padding: 14px;
+    right: max(16px, env(safe-area-inset-right));
+    bottom: max(16px, env(safe-area-inset-bottom));
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-actions .btn,
+  .contact-form .btn,
+  .gift-banner .btn {
+    width: 100%;
+    justify-content: center;
+    min-height: 48px;
+  }
+
+  input,
+  select,
+  textarea {
+    font-size: 16px !important; /* Evita zoom automático en iOS Safari */
+  }
+
+  .container {
+    padding-left: max(16px, env(safe-area-inset-left));
+    padding-right: max(16px, env(safe-area-inset-right));
   }
 }
+
+@media (max-width: 480px) {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  .hero h1 {
+    font-size: 1.85rem;
+    line-height: 1.15;
+  }
+
+  .section {
+    padding: 52px 0;
+  }
+
+  .metrics-bar,
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  footer {
+    padding-bottom: calc(36px + env(safe-area-inset-bottom));
+  }
+}
+
